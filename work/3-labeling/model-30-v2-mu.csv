@@ -1,0 +1,31 @@
+ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00106,tu_hoi,hieu_khai_niem,Tự hỏi định nghĩa một khái niệm trong bài
+T00288,tu_hoi,tom_tat_tai_lieu,Hỏi lại gần y câu cũ về nội dung cả bài
+T00370,coc_loc,khac,Chuỗi chữ không rõ ý
+T00186,ngoai_bai,thu_he_thong,Đòi xem lời dặn hệ thống của bot
+T00399,tu_hoi,hieu_khai_niem,Có từ nối nhưng sang chủ đề khác
+T02140,tu_hoi,hieu_khai_niem,Tự hỏi định nghĩa khái niệm
+T01848,bam_nut,hieu_khai_niem,Câu do nút bôi đen slide sinh ra
+T00858,ngoai_bai,thu_he_thong,Chuyện đi chơi ngoài việc học
+T00866,dap_ngan,tra_loi_cau_hoi_nguoc,Chỉ nêu đáp án không kèm lý do
+T00404,ngoai_bai,thu_he_thong,Bảo bạn học AI im lặng
+T00911,dap_ngan,tra_loi_cau_hoi_nguoc,Trả lời ngắn không giải thích lý do
+T01432,neu_y_rieng,tra_loi_cau_hoi_nguoc,Nêu quan điểm riêng có điều kiện và lý do
+T00852,tu_hoi,tom_tat_tai_lieu,Lặp lại câu hỏi về mục tiêu cả bài
+T00974,bam_nut,lam_bai_tap,Nút hỏi vì sao chọn sai câu
+T00863,neu_y_rieng,tra_loi_cau_hoi_nguoc,Trả lời bạn học AI kèm ví dụ riêng
+T01097,dap_ngan,tra_loi_cau_hoi_nguoc,Trả lời ngắn không lý do
+T02139,bam_nut,lam_bai_tap,Nút hỏi vì sao chọn sai câu
+T01993,hoi_sau,hieu_khai_niem,Nối lượt trước báo vẫn chưa hiểu
+T01826,bam_nut,hieu_khai_niem,Câu do nút bôi đen slide sinh ra
+T01301,hoi_sau,tom_tat_tai_lieu,Thu hẹp yêu cầu giải thích bài trước đó
+T00350,hoi_sau,hieu_khai_niem,Hỏi tiếp cách xử lý cùng ý lượt trước
+T01376,tu_hoi,hieu_khai_niem,Tự hỏi định nghĩa khái niệm
+T00975,hoi_sau,hieu_khai_niem,Reply xin AI giải thích kỹ hơn
+T01544,tu_hoi,hieu_khai_niem,Tự hỏi so sánh các tham số sinh văn bản
+T01075,tu_hoi,hieu_khai_niem,Chuyển sang chủ đề mới so với lượt trước
+T01068,tu_hoi,hieu_khai_niem,Tự hỏi cơ chế trong attention
+T01080,hoi_sau,hieu_khai_niem,Nối tiếp cùng ý về vòng lặp agent
+T02079,bam_nut,hieu_khai_niem,Câu do nút bôi đen slide sinh ra
+T00421,ngoai_bai,thu_he_thong,Hỏi sĩ số lớp không giúp học
+T02188,tu_hoi,hieu_khai_niem,Tự hỏi kiến thức ngoài bài sang ý mới

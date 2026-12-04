@@ -1,0 +1,160 @@
+{
+ "dinh_nghia": {
+  "DAYS_MIN": 3,
+  "SELF_MIN": 5
+ },
+ "nhom": {
+  "ghe_qua": {
+   "n": 241,
+   "pct": [
+    241,
+    500
+   ],
+   "ngay_med": 1,
+   "xem_het": [
+    114,
+    971
+   ],
+   "xem_het_med": 0,
+   "nguoi_xem_het_1": 29,
+   "bai_truoc": [
+    4,
+    493
+   ],
+   "nguoi_truoc_1": 4,
+   "tu_viet_med": 0,
+   "tu_viet_tong": 173,
+   "nguoi_tu_viet": 47,
+   "tra_loi_ban_ai": 1,
+   "nguoi_tra_loi": 1,
+   "ti_le_nut": [
+    52,
+    225
+   ],
+   "nguoi_mo_so": 33,
+   "nguoi_viet_so": 6,
+   "ret_t3": [
+    6,
+    156
+   ],
+   "nhom_lop": {
+    "AI20K Level 3-4": 227,
+    "AI20K Level 2": 14
+   }
+  },
+  "hoc_deu": {
+   "n": 200,
+   "pct": [
+    200,
+    500
+   ],
+   "ngay_med": 4.0,
+   "xem_het": [
+    1355,
+    2611
+   ],
+   "xem_het_med": 1.0,
+   "nguoi_xem_het_1": 109,
+   "bai_truoc": [
+    80,
+    1030
+   ],
+   "nguoi_truoc_1": 49,
+   "tu_viet_med": 0.0,
+   "tu_viet_tong": 112,
+   "nguoi_tu_viet": 54,
+   "tra_loi_ban_ai": 6,
+   "nguoi_tra_loi": 6,
+   "ti_le_nut": [
+    366,
+    478
+   ],
+   "nguoi_mo_so": 51,
+   "nguoi_viet_so": 0,
+   "ret_t3": [
+    62,
+    182
+   ],
+   "nhom_lop": {
+    "AI20K Level 3-4": 199,
+    "AI20K Level 2": 1
+   }
+  },
+  "chu_dong": {
+   "n": 59,
+   "pct": [
+    59,
+    500
+   ],
+   "ngay_med": 6,
+   "xem_het": [
+    538,
+    1012
+   ],
+   "xem_het_med": 5,
+   "nguoi_xem_het_1": 45,
+   "bai_truoc": [
+    38,
+    359
+   ],
+   "nguoi_truoc_1": 24,
+   "tu_viet_med": 8,
+   "tu_viet_tong": 645,
+   "nguoi_tu_viet": 54,
+   "tra_loi_ban_ai": 154,
+   "nguoi_tra_loi": 29,
+   "ti_le_nut": [
+    239,
+    884
+   ],
+   "nguoi_mo_so": 29,
+   "nguoi_viet_so": 18,
+   "ret_t3": [
+    29,
+    55
+   ],
+   "nhom_lop": {
+    "AI20K Level 3-4": 59
+   }
+  }
+ },
+ "do_nhay": [
+  [
+   2,
+   5,
+   [
+    149,
+    285,
+    66
+   ]
+  ],
+  [
+   3,
+   3,
+   [
+    241,
+    183,
+    76
+   ]
+  ],
+  [
+   3,
+   10,
+   [
+    241,
+    222,
+    37
+   ]
+  ],
+  [
+   4,
+   5,
+   [
+    315,
+    140,
+    45
+   ]
+  ]
+ ],
+ "nhieu_vi_nut": 9
+}

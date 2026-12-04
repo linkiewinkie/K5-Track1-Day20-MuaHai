@@ -1,0 +1,112 @@
+{
+ "n": 300,
+ "A": [
+  [
+   "coc_loc",
+   16
+  ],
+  [
+   "ngoai_bai",
+   10
+  ],
+  [
+   "bam_nut",
+   128
+  ],
+  [
+   "dap_ngan",
+   24
+  ],
+  [
+   "tu_hoi",
+   75
+  ],
+  [
+   "hoi_sau",
+   30
+  ],
+  [
+   "neu_y_rieng",
+   17
+  ]
+ ],
+ "B": [
+  [
+   "hieu_khai_niem",
+   177
+  ],
+  [
+   "lam_bai_tap",
+   41
+  ],
+  [
+   "tra_loi_cau_hoi_nguoc",
+   32
+  ],
+  [
+   "tom_tat_tai_lieu",
+   13
+  ],
+  [
+   "hoi_ve_lop_hoc",
+   10
+  ],
+  [
+   "thu_he_thong",
+   10
+  ],
+  [
+   "nho_lam_ho",
+   1
+  ],
+  [
+   "khac",
+   16
+  ]
+ ],
+ "sau_theo_tuan": {
+  "T1": [
+   4,
+   13
+  ],
+  "T2": [
+   26,
+   146
+  ],
+  "T3": [
+   8,
+   55
+  ],
+  "T4": [
+   9,
+   86
+  ]
+ },
+ "bam_nut_theo_tuan": {
+  "T1": [
+   5,
+   13
+  ],
+  "T2": [
+   53,
+   146
+  ],
+  "T3": [
+   31,
+   55
+  ],
+  "T4": [
+   39,
+   86
+  ]
+ },
+ "tin_chep_goi_y": [
+  131,
+  1587
+ ],
+ "so_cau_goi_y": 179,
+ "tu_viet_bo_chep": [
+  155,
+  500
+ ]
+}

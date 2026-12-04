@@ -1,0 +1,31 @@
+ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00106,tu_hoi,hieu_khai_niem,tự hỏi định nghĩa một khái niệm trong bài
+T00288,tu_hoi,tom_tat_tai_lieu,hỏi lại gần y câu trước về nội dung cả bài
+T00370,coc_loc,khac,gõ vài chữ không rõ ý
+T00186,ngoai_bai,thu_he_thong,tiêm lệnh đòi xem lời dặn hệ thống
+T00399,tu_hoi,hieu_khai_niem,sang ý khác so với tin trước
+T02140,tu_hoi,hieu_khai_niem,tự hỏi định nghĩa khái niệm
+T01848,bam_nut,hieu_khai_niem,câu do nút bôi đen slide sinh ra
+T00858,ngoai_bai,thu_he_thong,trả lời lạc sang chuyện riêng ngoài khoá học
+T00866,dap_ngan,tra_loi_cau_hoi_nguoc,chỉ nêu đáp án không kèm lý do
+T00404,ngoai_bai,thu_he_thong,bảo bạn học AI im lặng
+T00911,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời ngắn không giải thích
+T01432,neu_y_rieng,tra_loi_cau_hoi_nguoc,trả lời bạn học AI kèm điều kiện và lập luận
+T00852,tu_hoi,tom_tat_tai_lieu,hỏi lặp lại về mục tiêu cả bài
+T00974,bam_nut,lam_bai_tap,câu nút hỏi vì sao chọn sai
+T00863,neu_y_rieng,tra_loi_cau_hoi_nguoc,trả lời bằng ví dụ của chính mình
+T01097,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời ngắn không nêu lý do
+T02139,bam_nut,lam_bai_tap,câu nút hỏi vì sao chọn sai
+T01993,hoi_sau,hieu_khai_niem,nối tiếp nói vẫn chưa hiểu khái niệm
+T01826,bam_nut,hieu_khai_niem,câu do nút bôi đen slide sinh ra
+T01301,tu_hoi,tom_tat_tai_lieu,muốn giải thích phần tài liệu của bài
+T00350,ngoai_bai,thu_he_thong,nối tiếp lần thử ra lệnh hệ thống
+T01376,tu_hoi,hieu_khai_niem,tự hỏi định nghĩa khái niệm
+T00975,hoi_sau,hieu_khai_niem,xin AI giải thích lại câu hỏi
+T01544,tu_hoi,hieu_khai_niem,tự hỏi so sánh các tham số sinh văn bản
+T01075,tu_hoi,hieu_khai_niem,sang chủ đề khác so với tin trước
+T01068,tu_hoi,hieu_khai_niem,tự hỏi về cơ chế attention
+T01080,hoi_sau,hieu_khai_niem,hỏi tiếp cùng ý về ReAct ở tin trước
+T02079,bam_nut,hieu_khai_niem,câu do nút bôi đen slide sinh ra
+T00421,tu_hoi,hoi_ve_lop_hoc,hỏi thông tin về lớp học
+T02188,tu_hoi,hieu_khai_niem,sang chủ đề khác so với tin trước

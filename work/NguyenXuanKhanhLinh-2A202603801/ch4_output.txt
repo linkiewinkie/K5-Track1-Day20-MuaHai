@@ -1,0 +1,23 @@
+
+Nhóm (ngày ≥ 3; chủ động = tự viết ≥ 5 tin hoặc ≥ 1 ý sổ được nhận xét):
+  ghe_qua: 241/500 = 48.2% | ngày med 1 | xem hết (cặp) 114/971 = 11.7% | người xem hết ≥1 29/241 = 12.0% | bài chuẩn bị trước 4/493 = 0.8% | người chuẩn bị ≥1 bài 4/241 = 1.7% | tự viết med 0 | người tự viết 47/241 = 19.5% | người trả lời bạn AI 1/241 = 0.4% | % tin nút 52/225 = 23.1% | mở sổ 33/241 = 13.7% | viết sổ 6/241 = 2.5% | core action T3 (trong số hoạt động T2) 6/156 = 3.8% | {'AI20K Level 3-4': 227, 'AI20K Level 2': 14}
+  hoc_deu: 200/500 = 40.0% | ngày med 4.0 | xem hết (cặp) 1355/2611 = 51.9% | người xem hết ≥1 109/200 = 54.5% | bài chuẩn bị trước 80/1030 = 7.8% | người chuẩn bị ≥1 bài 49/200 = 24.5% | tự viết med 0.0 | người tự viết 54/200 = 27.0% | người trả lời bạn AI 6/200 = 3.0% | % tin nút 366/478 = 76.6% | mở sổ 51/200 = 25.5% | viết sổ 0/200 = 0.0% | core action T3 (trong số hoạt động T2) 62/182 = 34.1% | {'AI20K Level 3-4': 199, 'AI20K Level 2': 1}
+  chu_dong: 59/500 = 11.8% | ngày med 6 | xem hết (cặp) 538/1012 = 53.2% | người xem hết ≥1 45/59 = 76.3% | bài chuẩn bị trước 38/359 = 10.6% | người chuẩn bị ≥1 bài 24/59 = 40.7% | tự viết med 8 | người tự viết 54/59 = 91.5% | người trả lời bạn AI 29/59 = 49.2% | % tin nút 239/884 = 27.0% | mở sổ 29/59 = 49.2% | viết sổ 18/59 = 30.5% | core action T3 (trong số hoạt động T2) 29/55 = 52.7% | {'AI20K Level 3-4': 59}
+  độ nhạy ngày≥2, tự viết≥5: {'ghe_qua': 149, 'hoc_deu': 285, 'chu_dong': 66}
+  độ nhạy ngày≥3, tự viết≥3: {'ghe_qua': 241, 'chu_dong': 76, 'hoc_deu': 183}
+  độ nhạy ngày≥3, tự viết≥10: {'ghe_qua': 241, 'chu_dong': 37, 'hoc_deu': 222}
+  độ nhạy ngày≥4, tự viết≥5: {'ghe_qua': 315, 'hoc_deu': 140, 'chu_dong': 45}
+
+Người ≥10 tin mà ≥80% là nút / chép gợi ý: 9 → nhóm của họ: Counter({'hoc_deu': 8, 'ghe_qua': 1})
+
+Ứng viên pro user (top 10):
+  HVFE6ABE | AI20K Level 3-4 | ngày 15 | tin 51 (nút 29) | tự viết 22 | trả lời bạn AI 4 | xem hết 53/57 | bài trước buổi 1/12 | sổ nhận xét 29 | flush 'hidden' 140/346
+  HV2CCF09 | AI20K Level 3-4 | ngày 5 | tin 38 (nút 0) | tự viết 38 | trả lời bạn AI 30 | xem hết 21/24 | bài trước buổi 3/5 | sổ nhận xét 0 | flush 'hidden' 28/97
+  HVB44ADA | AI20K Level 3-4 | ngày 3 | tin 1 (nút 0) | tự viết 1 | trả lời bạn AI 0 | xem hết 0/2 | bài trước buổi 0/1 | sổ nhận xét 20 | flush 'hidden' 81/83
+  HV29842F | AI20K Level 3-4 | ngày 6 | tin 1 (nút 1) | tự viết 0 | trả lời bạn AI 0 | xem hết 16/28 | bài trước buổi 0/8 | sổ nhận xét 18 | flush 'hidden' 43/188
+  HV4BC9CA | AI20K Level 3-4 | ngày 4 | tin 26 (nút 4) | tự viết 22 | trả lời bạn AI 1 | xem hết 4/6 | bài trước buổi 0/2 | sổ nhận xét 10 | flush 'hidden' 13/35
+  HV7136A2 | AI20K Level 3-4 | ngày 8 | tin 13 (nút 3) | tự viết 10 | trả lời bạn AI 4 | xem hết 11/19 | bài trước buổi 0/5 | sổ nhận xét 13 | flush 'hidden' 199/285
+  HV2F457E | AI20K Level 3-4 | ngày 15 | tin 49 (nút 1) | tự viết 48 | trả lời bạn AI 2 | xem hết 4/17 | bài trước buổi 0/10 | sổ nhận xét 0 | flush 'hidden' 422/448
+  HVE1F2C5 | AI20K Level 3-4 | ngày 12 | tin 34 (nút 3) | tự viết 31 | trả lời bạn AI 11 | xem hết 15/21 | bài trước buổi 1/6 | sổ nhận xét 0 | flush 'hidden' 181/368
+  HVE3033F | AI20K Level 3-4 | ngày 9 | tin 24 (nút 3) | tự viết 21 | trả lời bạn AI 20 | xem hết 9/19 | bài trước buổi 2/9 | sổ nhận xét 0 | flush 'hidden' 86/141
+  HVDEC27B | AI20K Level 3-4 | ngày 4 | tin 24 (nút 0) | tự viết 24 | trả lời bạn AI 0 | xem hết 0/5 | bài trước buổi 0/3 | sổ nhận xét 5 | flush 'hidden' 99/113

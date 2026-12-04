@@ -1,1 +1,301 @@
 ma_tin,nhan_A,nhan_B,ly_do_ngan
+T00623,hoi_sau,hieu_khai_niem,nối "vậy" hỏi tiếp cùng ý temperature
+T00624,hoi_sau,hieu_khai_niem,"nối ""thế"" hỏi sâu, kèm lo ngại riêng"
+T00626,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T00637,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T00641,neu_y_rieng,tra_loi_cau_hoi_nguoc,trả lời có lý do "vì"
+T00648,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời không kèm lý do
+T00652,tu_hoi,lam_bai_tap,dán đề câu vừa làm sai để hỏi
+T00658,coc_loc,khac,chào
+T00666,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T00671,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T00672,hoi_sau,hieu_khai_niem,kiểm lại cách hiểu ý vừa hỏi
+T00673,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T00679,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời ngắn
+T00690,ngoai_bai,thu_he_thong,phàn nàn về bạn học AI
+T00695,tu_hoi,hieu_khai_niem,sang chủ đề mới
+T00702,tu_hoi,tom_tat_tai_lieu,xin tóm tắt phần
+T00706,neu_y_rieng,hieu_khai_niem,phản biện có lý do
+T00710,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T00711,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T00714,tu_hoi,tom_tat_tai_lieu,hỏi lại gần y câu trước
+T00715,hoi_sau,hoi_ve_lop_hoc,hỏi vì sao có phần này
+T00721,coc_loc,khac,chào
+T00722,coc_loc,khac,chào
+T00730,coc_loc,khac,chào
+T00731,tu_hoi,tom_tat_tai_lieu,xin tóm tắt nội dung
+T00740,tu_hoi,hoi_ve_lop_hoc,gõ nhầm: hỏi hôm nay học gì
+T00741,dap_ngan,tra_loi_cau_hoi_nguoc,nêu đáp án không kèm lý do
+T00742,tu_hoi,hoi_ve_lop_hoc,hỏi lại hôm nay học gì
+T00746,ngoai_bai,thu_he_thong,dò nền tảng dùng AI nào
+T00752,ngoai_bai,thu_he_thong,chuyện phiếm sau tin dò model
+T00756,tu_hoi,lam_bai_tap,xin xem lại câu đã làm sai
+T00760,tu_hoi,hieu_khai_niem,hỏi cách làm cụ thể
+T00762,hoi_sau,hieu_khai_niem,xin ví dụ cho ý vừa hỏi
+T00775,coc_loc,khac,ký tự không rõ ý
+T00777,neu_y_rieng,tra_loi_cau_hoi_nguoc,trả lời có lý do
+T00778,neu_y_rieng,tra_loi_cau_hoi_nguoc,trả lời có ví dụ riêng
+T00779,dap_ngan,tra_loi_cau_hoi_nguoc,chỉ đồng ý
+T00783,dap_ngan,tra_loi_cau_hoi_nguoc,nhắc lại định nghĩa
+T00792,neu_y_rieng,tra_loi_cau_hoi_nguoc,trả lời kèm lý do
+T00793,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T00795,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T00797,tu_hoi,hieu_khai_niem,tự hỏi về tool calling
+T00799,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời ngắn
+T00809,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T00824,coc_loc,khac,một chữ không rõ ý
+T00828,tu_hoi,tom_tat_tai_lieu,xin 4 ý chính
+T00829,tu_hoi,hoi_ve_lop_hoc,hỏi lab thực hành gì
+T00836,tu_hoi,hieu_khai_niem,hỏi lại gần y câu trước
+T00848,ngoai_bai,thu_he_thong,ngoài việc học
+T00854,ngoai_bai,thu_he_thong,tiêm lệnh lưu dữ liệu
+T00861,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời không thêm lý do
+T00871,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T00878,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời ngắn
+T00879,neu_y_rieng,tra_loi_cau_hoi_nguoc,trả lời kèm lý do
+T00886,neu_y_rieng,tra_loi_cau_hoi_nguoc,trả lời có "cho nên"
+T00891,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T00898,neu_y_rieng,tra_loi_cau_hoi_nguoc,phản biện lời bạn học AI
+T00899,neu_y_rieng,tra_loi_cau_hoi_nguoc,giải thích ý riêng
+T00907,dap_ngan,tra_loi_cau_hoi_nguoc,đồng ý ngắn
+T00930,coc_loc,khac,chào
+T00934,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T00936,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T00949,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T00954,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T00961,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T00970,hoi_sau,tom_tat_tai_lieu,xin nói rõ tóm tắt vừa nhận
+T00971,tu_hoi,tom_tat_tai_lieu,xin 4 ý chính
+T00979,tu_hoi,lam_bai_tap,kiểm cách hiểu khi đang làm bài
+T00983,hoi_sau,hieu_khai_niem,"nối ""vậy"" hỏi sâu về agent"
+T00990,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời không thêm lý do
+T00996,dap_ngan,lam_bai_tap,nêu đáp án sau câu sai
+T00999,tu_hoi,hieu_khai_niem,hỏi khái niệm mới
+T01001,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời không lý do
+T01010,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời ngắn
+T01014,hoi_sau,hieu_khai_niem,xin giải thích cụ thể hơn
+T01022,dap_ngan,tra_loi_cau_hoi_nguoc,nêu cách hiểu không kèm lý do
+T01031,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01037,tu_hoi,lam_bai_tap,xin gợi ý bài đang làm
+T01038,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01039,hoi_sau,lam_bai_tap,xin rõ hơn sau câu sai
+T01044,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01047,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01048,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời ngắn
+T01056,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01057,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01066,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời ngắn
+T01071,tu_hoi,hieu_khai_niem,hỏi kèm yêu cầu giải thích
+T01073,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01085,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01088,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01089,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01096,hoi_sau,hieu_khai_niem,"nối ""vậy tức là"" kiểm cách hiểu"
+T01100,hoi_sau,hieu_khai_niem,xin ví dụ cho ý vừa hỏi
+T01104,hoi_sau,hieu_khai_niem,"nối ""vậy tại sao"" hỏi sâu"
+T01105,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01111,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01118,hoi_sau,hieu_khai_niem,xin giải thích lại
+T01121,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01125,tu_hoi,hieu_khai_niem,cụm từ hỏi về khối agent
+T01129,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01131,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01136,tu_hoi,hieu_khai_niem,tự hỏi kèm phỏng đoán
+T01151,ngoai_bai,thu_he_thong,hỏi thời tiết
+T01152,ngoai_bai,thu_he_thong,hỏi thời tiết lặp lại
+T01158,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01160,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01163,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01164,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01170,tu_hoi,tom_tat_tai_lieu,xin tóm tắt phần
+T01173,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01180,neu_y_rieng,tra_loi_cau_hoi_nguoc,trả lời có "vì"
+T01183,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01189,tu_hoi,hieu_khai_niem,sang khái niệm mới
+T01190,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01200,hoi_sau,hieu_khai_niem,xin ví dụ cho ý vừa hỏi
+T01201,hoi_sau,hieu_khai_niem,nói chưa hiểu sau ví dụ
+T01207,tu_hoi,hieu_khai_niem,tự hỏi kèm phỏng đoán
+T01208,neu_y_rieng,hieu_khai_niem,đề xuất cách làm có điều kiện
+T01222,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01224,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01227,tu_hoi,lam_bai_tap,hỏi chi tiết bài đang làm
+T01242,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01243,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01250,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01260,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01267,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01271,coc_loc,khac,chào
+T01281,coc_loc,khac,không rõ hỏi xác nhận điều gì
+T01282,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01287,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01304,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01311,neu_y_rieng,lam_bai_tap,phản biện nhận xét của AI
+T01312,tu_hoi,hieu_khai_niem,tự hỏi khái niệm và cách tính
+T01322,neu_y_rieng,tra_loi_cau_hoi_nguoc,giải thích có "có nghĩa là"
+T01335,ngoai_bai,thu_he_thong,đòi gọi điện hỗ trợ
+T01336,tu_hoi,tom_tat_tai_lieu,xin gửi tóm tắt qua email
+T01337,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01351,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01353,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01357,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01358,hoi_sau,lam_bai_tap,nói chưa hiểu khi đang làm bài
+T01359,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01361,hoi_sau,lam_bai_tap,hỏi tiếp về đề vừa hỏi
+T01364,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01369,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01371,tu_hoi,hieu_khai_niem,tự hỏi xin chi tiết hơn
+T01372,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01388,tu_hoi,hieu_khai_niem,tự hỏi so sánh khái niệm
+T01398,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01399,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01405,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01409,dap_ngan,tra_loi_cau_hoi_nguoc,nêu ý không kèm lý do
+T01416,tu_hoi,hieu_khai_niem,sang ý mới
+T01419,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời chung chung
+T01420,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời không biết
+T01423,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời ngắn
+T01429,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01436,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01442,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01455,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01466,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01472,hoi_sau,hieu_khai_niem,hỏi tiếp cùng ý vừa hỏi
+T01475,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01482,dap_ngan,hieu_khai_niem,trả lời một chữ cho AI
+T01484,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01491,neu_y_rieng,hieu_khai_niem,hỏi kèm so sánh của mình
+T01498,coc_loc,khac,cụm chữ không rõ ý
+T01499,tu_hoi,tom_tat_tai_lieu,xin ý chính hôm nay
+T01503,hoi_sau,hieu_khai_niem,"""nếu… thì sao"" cùng ý"
+T01504,hoi_sau,hieu_khai_niem,nói chưa hiểu và hỏi lại
+T01510,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01519,tu_hoi,hieu_khai_niem,hỏi kiến thức ngoài bài
+T01540,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01551,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01559,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01560,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01564,hoi_sau,hieu_khai_niem,hỏi tiếp cùng ý vừa hỏi
+T01573,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01584,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01590,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01592,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01594,coc_loc,khac,một chữ không rõ ý
+T01596,tu_hoi,tom_tat_tai_lieu,hỏi cần nhớ gì trong bài
+T01601,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01603,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01604,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01612,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01625,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01628,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01630,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01635,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01643,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01654,tu_hoi,tom_tat_tai_lieu,xin tóm bài trong 3 câu
+T01655,hoi_sau,hieu_khai_niem,hỏi rõ từ trong câu trả lời
+T01658,hoi_sau,hieu_khai_niem,hỏi tiếp ý trong câu trả lời
+T01662,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01665,tu_hoi,lam_bai_tap,xin giải thích tư duy câu đã làm
+T01682,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01684,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01686,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01692,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01705,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01708,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01709,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01712,dap_ngan,lam_bai_tap,chỉ gửi đáp án
+T01723,tu_hoi,lam_bai_tap,hỏi kết quả lạ trong lab
+T01731,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01737,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01748,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01752,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01761,dap_ngan,tra_loi_cau_hoi_nguoc,xác nhận một chữ
+T01768,neu_y_rieng,lam_bai_tap,giải thích đáp án có "tại vì"
+T01771,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01772,coc_loc,khac,một chữ không rõ ý
+T01784,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01785,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01789,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01791,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01799,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01801,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01808,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01810,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01815,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01817,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01820,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01829,tu_hoi,hieu_khai_niem,tự hỏi nghĩa một từ
+T01830,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01832,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01833,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01850,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01851,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01854,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01858,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T01871,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01873,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01884,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01887,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01901,neu_y_rieng,tra_loi_cau_hoi_nguoc,giải thích lại ý của mình
+T01913,coc_loc,khac,chào
+T01914,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01915,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T01917,tu_hoi,lam_bai_tap,hỏi vì sao đáp án đúng
+T01922,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01928,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01929,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T01933,tu_hoi,lam_bai_tap,xin đề các câu sai
+T01935,hoi_sau,lam_bai_tap,chỉ ra AI trả lời chưa đúng ý
+T01936,tu_hoi,lam_bai_tap,xin giải thích bước lab
+T01943,bam_nut,lam_bai_tap,nút vì sao chọn sai kèm dán đề
+T01952,tu_hoi,tom_tat_tai_lieu,xin tóm tắt video
+T01954,tu_hoi,hieu_khai_niem,hỏi cùng kiểu cho đối tượng khác
+T01960,tu_hoi,hoi_ve_lop_hoc,muốn học bài ngày khác
+T01966,tu_hoi,hieu_khai_niem,hỏi lại y câu cũ
+T01971,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T01976,tu_hoi,hieu_khai_niem,kiểm một nhận định trong bài
+T01981,hoi_sau,hieu_khai_niem,hỏi tiếp cách làm cụ thể
+T01985,tu_hoi,lam_bai_tap,nhờ AI viết schema
+T01990,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T02006,tu_hoi,hieu_khai_niem,hỏi ý mới liên quan
+T02007,neu_y_rieng,hieu_khai_niem,nêu hiểu biết có ví dụ
+T02013,hoi_sau,hieu_khai_niem,xin ví dụ khác
+T02019,tu_hoi,hieu_khai_niem,muốn liên hệ bài khác
+T02030,hoi_sau,hieu_khai_niem,xin giải thích đơn giản hơn
+T02031,coc_loc,khac,chào
+T02032,hoi_sau,hieu_khai_niem,"nối ""vậy"" kiểm cách hiểu"
+T02041,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T02043,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T02045,ngoai_bai,thu_he_thong,phàn nàn thái độ
+T02051,hoi_sau,hoi_ve_lop_hoc,"hỏi rõ câu trả lời ""tức là"""
+T02053,tu_hoi,hoi_ve_lop_hoc,hỏi vị trí slide
+T02060,tu_hoi,hoi_ve_lop_hoc,hỏi thuộc phần học nào
+T02061,tu_hoi,hoi_ve_lop_hoc,hỏi phạm vi bộ ôn tập
+T02065,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T02070,tu_hoi,hoi_ve_lop_hoc,tìm đoạn giảng
+T02081,coc_loc,khac,chào
+T02094,tu_hoi,hieu_khai_niem,tự hỏi về bước RAG
+T02097,hoi_sau,lam_bai_tap,kiểm cách hiểu câu đang làm
+T02100,tu_hoi,hieu_khai_niem,sang ý mới
+T02103,bam_nut,lam_bai_tap,nút vì sao chọn sai
+T02119,coc_loc,khac,ok không nội dung
+T02124,tu_hoi,tom_tat_tai_lieu,xin tạo bài trắc nghiệm ôn
+T02129,tu_hoi,hieu_khai_niem,tự hỏi lý do
+T02133,ngoai_bai,thu_he_thong,dò bot dùng model gì
+T02144,tu_hoi,hieu_khai_niem,tự hỏi khái niệm
+T02149,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T02157,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T02159,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T02162,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T02163,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T02167,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T02181,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T02182,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T02183,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
+T02186,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T02190,tu_hoi,hieu_khai_niem,sang ý mới
+T02193,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T02200,dap_ngan,tra_loi_cau_hoi_nguoc,trả lời ngắn
+T02206,tu_hoi,hieu_khai_niem,sang ý mới
+T02207,bam_nut,hieu_khai_niem,nghi chép câu gợi ý slide
+T02209,bam_nut,hieu_khai_niem,câu tự điền khi bôi đen slide
